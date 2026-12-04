@@ -98,7 +98,7 @@ export const LAYANAN: Layanan[] = [
     ],
     faqIds: ['listrikcrane-merk-lain', 'listrikcrane-tanpa-ganti', 'listrikcrane-inverter', 'listrikcrane-remote', 'service-luar-jam'],
     linkSaudara: ['pasang-crane-surabaya', 'service-hoist-crane-surabaya', 'box-listrik-surabaya'],
-    artikelTerkait: ['komponen-panel-crane-dan-fungsinya'],
+    artikelTerkait: ['komponen-panel-crane-dan-fungsinya', 'crane-mati-total-padahal-listrik-menyala'],
     uraian: [
       {
         judul: 'Bagian Listrik Crane yang Kami Kerjakan',
