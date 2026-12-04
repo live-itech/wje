@@ -22,6 +22,8 @@ export type Layanan = {
   /** Keyword utama. Hanya halaman ini yang boleh mengejarnya. */
   keyword: string;
   h1: string;
+  /** Label pendek untuk menu navigasi (tetap memuat inti keyword). */
+  menu: string;
   /** Maksimal 60 karakter. */
   title: string;
   /** Maksimal 155 karakter, sertakan ajakan. */
@@ -62,6 +64,7 @@ export const LAYANAN: Layanan[] = [
     payung: 'crane',
     keyword: 'instalasi listrik crane surabaya',
     h1: 'Listrik Crane Surabaya — Panel Kontrol, Wiring, dan Perbaikan',
+    menu: 'Listrik Crane',
     title: 'Listrik Crane Surabaya | Panel, Wiring & Perbaikan - WJE',
     deskripsi: 'Jasa listrik crane di Surabaya: panel kontrol, wiring festoon dan busbar, remote, limit switch, sampai perbaikan crane mogok. Hubungi WhatsApp kami.',
     intro: 'Sebagian besar crane yang berhenti bekerja bukan rusak di besinya, melainkan di listriknya: kontaktor terbakar, kabel festoon putus, remote tidak merespons, atau limit switch macet. CV Wahyu Jaya Elektrik mengerjakan seluruh kelistrikan crane di Surabaya, dari pembuatan panel kontrol baru, penarikan kabel, pemasangan remote, sampai mencari dan memperbaiki kerusakan listrik pada crane yang sudah terpasang, apa pun merk dan kapasitasnya.',
@@ -128,6 +131,7 @@ export const LAYANAN: Layanan[] = [
     payung: 'crane',
     keyword: 'pasang crane surabaya',
     h1: 'Jasa Pasang Crane Surabaya — Overhead, Gantry, dan Monorail',
+    menu: 'Pasang Crane',
     title: 'Pasang Crane Surabaya | Overhead, Gantry & Monorail - WJE',
     deskripsi: 'Jasa pasang crane di Surabaya untuk pabrik dan gudang: overhead crane, gantry crane, monorail hoist. Survey gratis, struktur sampai panel. Hubungi WA.',
     intro: 'CV Wahyu Jaya Elektrik memasang crane untuk pabrik, gudang, dan bengkel di Surabaya: overhead crane, gantry crane, dan monorail hoist, berapa pun kapasitas yang Anda butuhkan. Kami mengerjakan seluruh rangkaiannya, dari survey dan perhitungan struktur, fabrikasi girder dan rel di workshop sendiri, pemasangan di lokasi, kelistrikan dan panel, sampai uji beban sebelum crane dipakai.',
@@ -197,6 +201,7 @@ export const LAYANAN: Layanan[] = [
     payung: 'crane',
     keyword: 'hoist crane surabaya',
     h1: 'Hoist Crane Surabaya — Instalasi, Fabrikasi, dan Service',
+    menu: 'Hoist Crane',
     title: 'Hoist Crane Surabaya | Instalasi & Fabrikasi - CV WJE',
     deskripsi: 'Jasa instalasi dan fabrikasi hoist crane di Surabaya dan sekitarnya. Survey lokasi gratis, penawaran tertulis, garansi. Hubungi WhatsApp kami.',
     intro: 'CV Wahyu Jaya Elektrik mengerjakan instalasi, fabrikasi, dan perbaikan hoist crane untuk pabrik dan bengkel di Surabaya dan berbagai kota di Jawa Timur, seperti Sidoarjo, Gresik, Mojokerto, dan Pasuruan. Kami mengerjakan dari perhitungan struktur, pembuatan rel, pemasangan hoist, sampai panel kendali. Survey lokasi gratis tanpa kewajiban melanjutkan.',
@@ -234,6 +239,7 @@ export const LAYANAN: Layanan[] = [
     payung: 'crane',
     keyword: 'jasa service hoist crane surabaya',
     h1: 'Jasa Service Hoist Crane Surabaya',
+    menu: 'Service Hoist Crane',
     title: 'Jasa Service Hoist Crane Surabaya | Teknisi CV WJE',
     deskripsi: 'Crane macet, bunyi kasar, atau rem tidak menahan? Teknisi kami siap ke lokasi Anda di Surabaya dan sekitarnya. Hubungi WhatsApp untuk penanganan cepat.',
     intro: 'Hoist crane yang berhenti bekerja membuat seluruh lini produksi ikut berhenti. CV Wahyu Jaya Elektrik melayani perbaikan dan perawatan berkala hoist crane di Surabaya dan sekitarnya, termasuk panggilan di luar jam kerja untuk kerusakan yang menghentikan produksi.',
@@ -269,6 +275,7 @@ export const LAYANAN: Layanan[] = [
     payung: 'crane',
     keyword: 'harga hoist crane 2 ton',
     h1: 'Harga Hoist Crane 2 Ton dan Kapasitas Lainnya',
+    menu: 'Harga Hoist Crane',
     title: 'Harga Hoist Crane 2 Ton Terbaru | CV WJE Surabaya',
     deskripsi: 'Rincian biaya hoist crane 2 ton sampai 5 ton beserta faktor yang mempengaruhinya. Minta penawaran tertulis lewat WhatsApp, survey lokasi gratis.',
     intro: 'Harga hoist crane tidak bisa ditentukan hanya dari kapasitasnya. Dua pabrik yang sama-sama butuh crane 2 ton bisa berbeda jauh biayanya karena panjang rel dan kondisi bangunannya berbeda. Halaman ini menjelaskan apa saja yang dihitung dalam penawaran kami, supaya Anda bisa membandingkan penawaran secara adil.',
@@ -307,6 +314,7 @@ export const LAYANAN: Layanan[] = [
     payung: 'lift',
     keyword: 'lift barang surabaya',
     h1: 'Lift Barang Surabaya — Cargo Lift untuk Ruko, Gudang, dan Pabrik',
+    menu: 'Lift Barang',
     title: 'Lift Barang Surabaya | Cargo Lift Custom - CV WJE',
     deskripsi: 'Pembuatan dan pemasangan lift barang di Surabaya dan sekitarnya. Ukuran menyesuaikan bangunan Anda. Survey gratis, hubungi WhatsApp kami.',
     intro: 'CV Wahyu Jaya Elektrik membuat dan memasang lift barang untuk ruko, gudang, restoran, dan pabrik di Surabaya dan sekitarnya. Setiap unit dibuat menyesuaikan ukuran bangunan dan jenis barang yang diangkut, bukan ukuran jadi yang dipaksa masuk. Survey lokasi gratis.',
@@ -344,6 +352,7 @@ export const LAYANAN: Layanan[] = [
     payung: 'lift',
     keyword: 'harga lift barang 2 lantai',
     h1: 'Harga Lift Barang 2 Lantai dan Rincian Biayanya',
+    menu: 'Harga Lift Barang',
     title: 'Harga Lift Barang 2 Lantai | Rincian Biaya - CV WJE',
     deskripsi: 'Rincian biaya lift barang 2 lantai dan 3 lantai beserta faktor penentunya. Minta penawaran tertulis lewat WhatsApp, survey lokasi gratis.',
     intro: 'Pertanyaan pertama yang masuk ke kami hampir selalu soal harga. Jawaban jujurnya, harga lift barang 2 lantai bergantung pada kapasitas, tinggi angkat, dan kondisi bangunan Anda. Halaman ini membuka apa saja yang kami hitung dalam penawaran, supaya Anda tahu penawaran yang wajar itu seperti apa.',
@@ -380,6 +389,7 @@ export const LAYANAN: Layanan[] = [
     payung: 'lift',
     keyword: 'jasa pembuatan lift barang',
     h1: 'Jasa Pembuatan Lift Barang Custom',
+    menu: 'Pembuatan Lift Barang Custom',
     title: 'Jasa Pembuatan Lift Barang Custom | CV WJE Surabaya',
     deskripsi: 'Lift barang dibuat menyesuaikan ukuran dan kebutuhan bangunan Anda, bukan ukuran jadi. Fabrikasi di workshop sendiri. Konsultasi lewat WhatsApp.',
     intro: 'Banyak bangunan tidak muat dipasangi lift barang ukuran jadi. Kami membuat lift barang dari nol menyesuaikan ruang yang ada, mulai dari gambar kerja, fabrikasi rangka di workshop sendiri, sampai pemasangan dan uji coba di lokasi Anda.',
@@ -418,6 +428,7 @@ export const LAYANAN: Layanan[] = [
     payung: 'elektrik',
     keyword: 'box listrik surabaya',
     h1: 'Box Listrik Surabaya — Box Panel Custom, Panel MDP, SDP, dan Kapasitor',
+    menu: 'Box Listrik & Panel',
     title: 'Box Listrik Surabaya | Box Panel Custom & MDP SDP - WJE',
     deskripsi: 'Pembuatan box listrik dan box panel custom di Surabaya: box MDP, SDP, panel kapasitor, panel kontrol. Bisa box kosong atau panel lengkap. Hubungi WhatsApp.',
     intro: 'CV Wahyu Jaya Elektrik membuat box listrik dan box panel di Surabaya sesuai ukuran dan kebutuhan Anda, dikerjakan di workshop sendiri. Anda bisa memesan box kosong untuk dirakit sendiri, atau panel lengkap yang sudah terpasang komponen dan siap disambung: panel MDP, SDP, panel kapasitor bank, panel kontrol mesin, dan panel crane. Kami juga memasang dan memperbaiki box panel di lokasi Anda.',
@@ -485,6 +496,7 @@ export const LAYANAN: Layanan[] = [
     payung: 'elektrik',
     keyword: 'kontraktor listrik surabaya',
     h1: 'Kontraktor Listrik Surabaya untuk Industri dan Usaha',
+    menu: 'Kontraktor Listrik',
     title: 'Kontraktor Listrik Surabaya | Industri & Pabrik - WJE',
     deskripsi: 'Kontraktor listrik di Surabaya untuk pabrik, gudang, dan ruko. Instalasi, panel, tambah daya, dan pengurusan SLO. Konsultasi lewat WhatsApp.',
     intro: 'CV Wahyu Jaya Elektrik menangani pekerjaan kelistrikan untuk pabrik, gudang, ruko, dan bangunan usaha di Surabaya dan sekitarnya. Kami mengerjakan dari perancangan, pembuatan panel, penarikan instalasi, sampai pengurusan SLO. Pekerjaan dikerjakan tim sendiri, bukan dialihkan ke pihak lain.',
@@ -523,6 +535,7 @@ export const LAYANAN: Layanan[] = [
     payung: 'elektrik',
     keyword: 'jasa instalasi listrik pabrik',
     h1: 'Jasa Instalasi Listrik Pabrik dan Gudang',
+    menu: 'Instalasi Listrik Pabrik',
     title: 'Jasa Instalasi Listrik Pabrik | Panel & Kabel - WJE',
     deskripsi: 'Instalasi listrik pabrik dan gudang: panel LVMDP, jalur daya mesin, grounding, kapasitor bank. Dikerjakan tanpa menghentikan produksi. Hubungi WhatsApp.',
     intro: 'Instalasi listrik pabrik berbeda dengan instalasi rumah. Bebannya besar, mesinnya sensitif, dan berhentinya produksi jauh lebih mahal daripada biaya instalasinya. CV Wahyu Jaya Elektrik mengerjakan instalasi kelistrikan industri di Surabaya dan sekitarnya, termasuk pekerjaan bertahap pada pabrik yang tetap berproduksi.',
@@ -561,6 +574,7 @@ export const LAYANAN: Layanan[] = [
     payung: 'elektrik',
     keyword: 'tambah daya listrik surabaya',
     h1: 'Tambah Daya Listrik Surabaya, Diurus Sampai Menyala',
+    menu: 'Tambah Daya PLN',
     title: 'Tambah Daya Listrik Surabaya | Urus PLN - CV WJE',
     deskripsi: 'Jasa pengurusan tambah daya listrik PLN di Surabaya, dari berkas sampai instalasi siap. MCB sering turun? Hubungi WhatsApp kami untuk konsultasi.',
     intro: 'MCB yang sering turun sendiri dan lampu yang meredup saat mesin besar menyala adalah tanda daya listrik Anda sudah tidak cukup. CV Wahyu Jaya Elektrik mengurus penambahan daya PLN di Surabaya dan sekitarnya, sekaligus menyiapkan instalasi dan panel agar daya barunya benar-benar bisa dipakai.',
